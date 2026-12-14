@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Card Vault</title>
+<style>
+body{max-width:46rem;margin:0 auto;padding:1.25rem 1rem 3rem;font:16px/1.6 system-ui,sans-serif;color:#111;background:#fff}
+h1{font-size:1.5rem;line-height:1.3;margin:0 0 .25rem}
+h2{font-size:1.05rem;margin:1.75rem 0 .5rem;text-transform:uppercase;letter-spacing:.02em}
+p,li{overflow-wrap:anywhere}
+ul{padding-left:1.15rem}
+li{margin:.35rem 0}
+a{color:#0b57d0}
+.upd{color:#444;margin:.2rem 0 1.2rem}
+footer{margin-top:2.5rem;font-size:.9rem;color:#555;border-top:1px solid #ddd;padding-top:.75rem}
+</style>
+</head>
+<body>
+<header>
+<h1>Privacy Policy — Card Vault</h1>
+<p class="upd">Last updated: 2026-12-14</p>
+<p>Live version: https://geopaul94.github.io/cardvault-privacy/</p>
+</header>
+
+<p>Card Vault is a personal card organiser. You save your own cards — number,
+holder name, expiry, bank, an optional payment-due day, optional notes — and the
+app shows them back to you when you need them. It is published by Ghonestapps
+(developer: Geo Paulson).</p>
+
+<p>The short version: your data stays on your phone, encrypted, and we receive
+nothing. Card Vault makes no payments and stores no card PINs or online-banking
+passwords.</p>
+
+<h2>1. Data we collect</h2>
+<p>We collect nothing. There are no accounts and no sign-in to use the app. There
+is no analytics or crash-reporting SDK inside it. We run no server of ours, so
+there is nowhere for your information to be sent. We cannot see your card
+numbers, your due dates, your notes or your security codes.</p>
+<p>The only third-party service the app can talk to is Google Drive, and only if
+you turn on the optional backup described in section 2.</p>
+
+<h2>2. Data stored on your device</h2>
+<ul>
+<li>Card details you enter — number, holder name, expiry date, bank and card
+name, optional payment-due day, optional notes — are saved only on your device,
+encrypted with AES-256. The key is held in your phone's secure keystore.</li>
+<li>The security code (CVV) is optional. Leave the field blank and no code is
+stored. If you do save one, it is encrypted with everything else, hidden by
+default, and needs your fingerprint, face or device PIN every time you reveal
+it. A revealed code hides itself again after a short time.</li>
+<li>Card scanning is optional. When you take a photo of a card, the text
+recognition runs entirely on your phone using Google ML Kit. The picture is
+processed in memory and thrown away straight after; the app does not store or
+upload it. The app does not ask for camera permission — the photo is taken
+through your phone's own camera.</li>
+<li>Drive backup is optional. If you enable it, the app writes an AES-256
+encrypted file to the hidden app-data area of your own Google Drive. To do that,
+Google passes the app your email address and profile name so it knows which
+account to write to. We never receive that address or the file, and only this
+app on your own account can read it. If you never turn backup on, the app
+touches no network with your card data.</li>
+</ul>
+<p>All of the above is removed when you uninstall the app or clear its storage.
+If you used Drive backup, the encrypted file in your own Drive is deleted with
+the uninstall, or you can remove it yourself in your Google account settings.</p>
+
+<h2>3. Permissions</h2>
+<ul>
+<li>USE_BIOMETRIC and USE_FINGERPRINT: opening the vault with your fingerprint,
+face or screen-lock credential. Android does the checking. The app never sees,
+records or transmits your biometric data — there is no biometric field for it to
+be stored in.</li>
+<li>INTERNET: the optional Drive backup, and nothing else.</li>
+<li>ACCESS_NETWORK_STATE: knowing whether a backup can run, so it can retry
+later instead of failing silently.</li>
+<li>POST_NOTIFICATIONS (Android 13 and up): the optional payment-due reminder.
+You can switch it off, and refusing it breaks nothing else.</li>
+<li>RECEIVE_BOOT_COMPLETED: putting your reminders back after a restart, so a
+reboot does not silently lose them.</li>
+<li>VIBRATE: haptic feedback when you save or unlock.</li>
+</ul>
+<p>Check us: Android Settings, then Apps, then Card Vault, then Permissions. You
+will see no camera, no contacts, no location, no microphone, no storage
+permission.</p>
+
+<h2>4. Background work</h2>
+<p>If you set a payment-due day, the app schedules a reminder on your device with
+Android's WorkManager. The reminder is built locally from your own entry; it
+uploads nothing and contacts no notification server.</p>
+
+<h2>5. Children</h2>
+<p>Card Vault is not directed at children under 13. It is not knowingly used by
+anyone under 13, and it collects no information about any person beyond what you
+type in yourself.</p>
+
+<h2>6. Data retention and deletion</h2>
+<p>Delete any single card at any time from inside the app. To erase everything:
+Android Settings, then Apps, then Card Vault, then Storage, then Clear storage,
+or just uninstall. Both work because nothing is stored anywhere else — there is
+no server-side copy for us to delete, and no backup file remains if you never
+enabled Drive backup.</p>
+
+<h2>7. Your rights</h2>
+<p>Under India's Digital Personal Data Protection Act, 2023, and equivalent laws
+elsewhere, you can ask to access or erase your personal data. Since we hold none
+of yours, the honest answer to any such request is that we have no record of you.
+Write to us below and we will confirm that in writing.</p>
+
+<h2>8. Data sharing and selling</h2>
+<p>We do not sell, rent or trade any information, and we have none to sell. No
+analytics or tracking library is built into the app. The only third party that can
+receive anything is Google, holding your own encrypted backup file under your own
+account, exactly as described in section 2.</p>
+
+<h2>9. Changes</h2>
+<p>If this policy changes, the "Last updated" date above will change and the new
+version will be published at the same address.</p>
+
+<h2>10. Contact</h2>
+<p>Questions about this policy: <a href="mailto:geopaul94@gmail.com">geopaul94@gmail.com</a></p>
+
+<footer>Card Vault — published by Ghonestapps (Geo Paulson). This policy covers
+the Android app on Google Play and the data it handles on your device.</footer>
+</body>
+</html>
